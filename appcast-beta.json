@@ -1,17 +1,17 @@
 {
-  "version": "1.50.165",
+  "version": "1.50.166",
   "channel": "beta",
-  "notes": "fix(macos): use kernel flock for single-instance lock to prevent PID-reuse self-exit on reboot",
+  "notes": "fix(windows-service): wait up to 5s for starting LuxCoreService before prompting UAC on early boot",
   "macOS": {
     "url": "https://drive.usercontent.google.com/download?id=1eNi0j3mwEtpBQJmHmvg-AVn1vzaSbP8x&export=download&confirm=t",
-    "sha256": "35f0f2b74534e0592a785701b7d27b086bb0ddb597f9421a71b8ce68f91786b3",
-    "size": 46509972,
-    "version": "1.50.165"
+    "sha256": "61a805bd66f684edf3e70b91e944076378a752d74a17bc58f602e3ed65ca7690",
+    "size": 46544941,
+    "version": "1.50.166"
   },
   "windows": {
     "url": "https://drive.usercontent.google.com/download?id=1M-ZD53ltBLX8KzpexH_qSGj5Rzz7Q5LU&export=download&confirm=t",
-    "sha256": "4b6fdaf25d5d1470451b0acf3f51c36352a20b7b1ceeaaa6533ac00ae1669b11",
-    "size": 26296619,
-    "version": "1.50.165"
+    "sha256": "8cd64871e7a82b3b1917fd2ad65f056346581a648868b07f3a3717fcfb39d99b",
+    "size": 26297946,
+    "version": "1.50.166"
   }
 }
