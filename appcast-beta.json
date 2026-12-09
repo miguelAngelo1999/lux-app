@@ -1,17 +1,17 @@
 {
-  "version": "1.50.166",
+  "version": "1.50.167",
   "channel": "beta",
-  "notes": "fix(windows-service): wait up to 5s for starting LuxCoreService before prompting UAC on early boot",
+  "notes": "release (beta): 1.50.166",
   "macOS": {
     "url": "https://drive.usercontent.google.com/download?id=1eNi0j3mwEtpBQJmHmvg-AVn1vzaSbP8x&export=download&confirm=t",
-    "sha256": "61a805bd66f684edf3e70b91e944076378a752d74a17bc58f602e3ed65ca7690",
-    "size": 46544941,
-    "version": "1.50.166"
+    "sha256": "7ed988a62cea179290155945a95ad6861cc16e2faa403944d4ab2315d46df984",
+    "size": 46545150,
+    "version": "1.50.167"
   },
   "windows": {
     "url": "https://drive.usercontent.google.com/download?id=1M-ZD53ltBLX8KzpexH_qSGj5Rzz7Q5LU&export=download&confirm=t",
-    "sha256": "8cd64871e7a82b3b1917fd2ad65f056346581a648868b07f3a3717fcfb39d99b",
-    "size": 26297946,
-    "version": "1.50.166"
+    "sha256": "52c212cf323e83c551cfd4af772c7f03792a916dd2e33f38bf6bdf037aeb16b9",
+    "size": 26303997,
+    "version": "1.50.167"
   }
 }
